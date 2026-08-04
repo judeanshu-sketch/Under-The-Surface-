@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploring the Blue Oceans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header>
+        <h1 class="wave-title">
+            <span>E</span><span>x</span><span>p</span><span>l</span><span>o</span><span>r</span><span>i</span><span>n</span><span>g</span> 
+            <span>t</span><span>h</span><span>e</span> 
+            <span>O</span><span>c</span><span>e</span><span>a</span><span>n</span><span>s</span>
+        </h1>
+    </header>
+
+    <main>
+        <div id="flashcard-container" class="card">
+            <h2 id="ocean-name">Pacific Ocean</h2>
+            <p id="ocean-info">Oldest Ocean (~750M years ago). Remnant of Panthalassa super-ocean. Houses the Mariana Trench and the volcanic Ring of Fire, supporting deep-sea hydrothermal extremophiles.</p>
+            <button id="next-card-btn" onclick="nextOcean()">Explore Next</button>
+        </div>
+    </main>
+
+    <section id="quiz-section">
+        <h3>Ocean Intelligence Quiz</h3>
+        
+        <!-- Question 1 -->
+        <div class="quiz-block">
+            <p>1. Which ocean is the largest on Earth?</p>
+            <button onclick="checkAnswer(true, 'f1')">Pacific Ocean</button>
+            <button onclick="checkAnswer(false, 'f1')">Indian Ocean</button>
+            <button onclick="checkAnswer(false, 'f1')">Arctic Ocean</button>
+            <p id="f1" class="feedback"></p>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="quiz-block" style="margin-top: 20px;">
+            <p>2. Which is the oldest ocean on Earth?</p>
+            <button onclick="checkAnswer(true, 'f2')">Pacific Ocean</button>
+            <button onclick="checkAnswer(false, 'f2')">Indian Ocean</button>
+            <button onclick="checkAnswer(false, 'f2')">Arctic Ocean</button>
+            <p id="f2" class="feedback"></p>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="quiz-block" style="margin-top: 20px;">
+            <p>3. Approximately when was the Indian Ocean formed?</p>
+            <button onclick="checkAnswer(false, 'f3')">~750 Million years ago</button>
+            <button onclick="checkAnswer(true, 'f3')">~140 Million years ago</button>
+            <button onclick="checkAnswer(false, 'f3')">~65 Million years ago</button>
+            <p id="f3" class="feedback"></p>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="quiz-block" style="margin-top: 20px;">
+            <p>4. Which is the smallest and shallowest ocean on Earth?</p>
+            <button onclick="checkAnswer(false, 'f4')">Pacific Ocean</button>
+            <button onclick="checkAnswer(false, 'f4')">Indian Ocean</button>
+            <button onclick="checkAnswer(true, 'f4')">Arctic Ocean</button>
+            <p id="f4" class="feedback"></p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
